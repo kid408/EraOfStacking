@@ -1,0 +1,10 @@
+player_id,weapon_type_1,weapon_type_2,weapon_type_3,weapon_type_4,weapon_type_5
+-1,武器类型1,武器类型2,武器类型3,武器类型4,武器类型5
+wind,pistol,smg,sword,spear,revolver
+ember,wand,laser,pistol,shotgun,smg
+abyssal,punch,axe,shotgun,spear,chainsaw
+nightbane,wand,pistol,laser,revolver,smg
+flashblade,sword,spear,punch,revolver,smg
+shadowbinder,wand,laser,pistol,shotgun,sword
+bloodpact,chainsaw,punch,axe,shotgun,wand
+lone_edge,revolver,pistol,sword,shotgun,smg
